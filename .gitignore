@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+
+# Private environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+
+# Local databases
+*.db
+*.db-wal
+*.db-shm
+
+# Collected data
+data/raw/
+data/processed/
+
+# macOS files
+.DS_Store
